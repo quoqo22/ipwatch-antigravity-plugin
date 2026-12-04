@@ -57,6 +57,6 @@ Access is scoped to the single account you approve and can be revoked at any tim
 ## Support & Legal
 
 - **Website:** https://ipwatch.in
-- **Support:** support@quoqo.one
+- **Support:** support@quoqotech.zohodesk.in
 - **Privacy Policy:** https://ipwatch.in/privacy
 - **Terms of Use:** https://ipwatch.in/terms
