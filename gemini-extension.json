@@ -1,0 +1,19 @@
+{
+  "name": "ipwatch",
+  "version": "1.0.0",
+  "description": "Monitor Indian trademark journals, review watch matches, run similarity searches, check brand protection findings, and generate clearance reports.",
+  "mcpServers": {
+    "ipwatch": {
+      "httpUrl": "https://ipwatch.in/mcp",
+      "authProviderType": "dynamic_discovery",
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "ipwatch.read",
+          "ipwatch.search",
+          "offline_access"
+        ]
+      }
+    }
+  }
+}

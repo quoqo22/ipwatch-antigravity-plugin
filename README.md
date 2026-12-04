@@ -23,6 +23,12 @@ Install from the repository or a local clone:
 agy plugin install https://github.com/quoqo22/ipwatch-antigravity-plugin
 ```
 
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/quoqo22/ipwatch-antigravity-plugin
+```
+
 ## Authentication
 
 IPWatch connects over Streamable HTTP (`https://ipwatch.in/mcp`) using **OAuth 2.0 with PKCE** and Dynamic Client Registration — no manual API key is required.
