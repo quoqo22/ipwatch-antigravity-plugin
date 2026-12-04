@@ -1,3 +1,5 @@
+<p><img src="assets/logo.svg" alt="IPWatch" width="64" height="64"></p>
+
 # IPWatch Plugin for Google Antigravity
 
 Connect Google Antigravity to your [IPWatch](https://ipwatch.in) account to monitor Indian Trade Marks Journals, inspect watch matches, run similarity searches, check brand-protection findings, and generate trademarkability clearance assessment reports.
