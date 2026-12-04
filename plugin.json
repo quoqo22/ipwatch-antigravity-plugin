@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ipwatch",
+  "displayName": "IPWatch",
+  "version": "1.0.0",
+  "description": "Monitor Indian trademark journals, review watch matches, run similarity searches, check brand protection findings, and generate clearance reports.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List my watched marks and show any new trademark journal matches needing review",
+    "Search Indian trademarks for a proposed brand name and summarize conflicts",
+    "Check my brand protection status and list recent clearance reports"
+  ],
+  "author": {
+    "name": "Quoqo Technologies Private Limited",
+    "url": "https://ipwatch.in"
+  },
+  "homepage": "https://ipwatch.in",
+  "repository": "https://github.com/quoqo22/ipwatch-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "trademark",
+    "ip",
+    "india",
+    "brand-protection",
+    "clearance",
+    "legal"
+  ]
+}
